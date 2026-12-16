@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/targetgaming27-dev/gup-sup/releases/download/v1.6/GupSup.apk",
-  "notes": "ऐप के अंदर GitHub अपडेट पॉपअप जुड़ा — नया वर्शन आते ही ऐप खोलने पर अपडेट मिलेगा। / In-app GitHub update popup added."
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/targetgaming27-dev/gup-sup/releases/download/v1.7/GupSup.apk",
+  "notes": "होम साफ़ — सिर्फ़ 3 ऑप्शन (Random/Girls/Priya), कैमरा टेस्ट और निर्देश हटाए, बाकी ऊपर कोने के ☰ मेनू में। / Clean home with only 3 options and corner menu."
 }
